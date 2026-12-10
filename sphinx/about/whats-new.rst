@@ -91,17 +91,20 @@ Bio-Formats improvements:
 
 * Automatically build Javadocs
 * Remove `ZarrReader` from `readers.txt`
+
     - See https://github.com/ome/ZarrReader/blob/main/README.md
 
 * Remove unsupported `Dockerfile`
 * Support re-opening readers when only file handles were closed via `IFormatReader.close(false)` (thanks to Talley Lambert)
 * Update `IExtraMetadataWriter.setExtraMetadata(...)` to accept an `Object`
 * `FakeReader`
+
     - correctly scale physical pixel sizes for each pyramid resolution
     - implement support for precompressed tiles
 
 * Add API to report bounding boxes for precompressed tiles
 * Add API to allow reporting of axis orientations
+
     - Designed to report anatomical orientation metadata as described in https://ngff.openmicroscopy.org/rfc/4
     - Implemented for medical imaging formats:
 
@@ -116,6 +119,7 @@ Bio-Formats improvements:
 * Deprecate upgrade check features that refer to `ci.openmicroscopy.org`
 * Fix behavior of `-no-upgrade` option in `xmlvalid`
 * ImageJ plugins
+
     - Allow slices to be deleted from virtual stacks
     - Do not fail to export if metadata describes an invalid number of bits per pixel
 
@@ -127,10 +131,12 @@ Component updates:
 * `org.slf4j:slf4j-api` was upgraded to `2.0.18`
 * `ch.qos.logback:logback-core` and `ch.qos.logback:logback-classic` were upgraded to `1.5.37`
 * Remove `turbojpeg` component in favor of `com.glencoesoftware:libjpeg-turbo:0.1.0`
+
     - The `turbojpeg` component in https://github.com/ome/bioformats has been fully removed, see https://github.com/glencoesoftware/libjpeg-turbo-java/releases/tag/v0.1.0
     - Note this adds OSX arm64 and Linux aarch64 support
 
 * OME components with `groupId` changed from `ome` to `org.openmicroscopy`:
+
     - `ome-stubs` was upgraded to `6.1.3`
     - `metakit` was upgraded to `5.5.0`
     - `ome-common` was upgraded to `7.0.0`
