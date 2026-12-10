@@ -80,8 +80,8 @@ The complete list of third-party dependencies for `formats-gpl.jar` is as follow
     * - `MinLog v1.3.1 <https://github.com/EsotericSoftware/minlog>`_
       - com.esotericsoftware.minlog:minlog:1.3.1
       - `BSD 3-Clause`_
-    * - `Guava v33.6.0-jre <https://github.com/google/guava>`_
-      - com.google.guava:guava:33.6.0-jre
+    * - `Guava v33.7.2-jre <https://github.com/google/guava>`_
+      - com.google.guava:guava:33.7.2-jre
       - `Apache License v2.0`_
     * - `JGoodies Common v1.7.0 <http://www.jgoodies.com/downloads/libraries/>`_
       - com.jgoodies:jgoodies-common:1.7.0
@@ -92,8 +92,8 @@ The complete list of third-party dependencies for `formats-gpl.jar` is as follow
     * - `Commons Logging v1.2 <http://commons.apache.org/logging/>`_
       - commons-logging:commons-logging:1.2
       - `Apache License v2.0`_
-    * - `NetCDF-Java Library v5.6.0 <https://docs.unidata.ucar.edu/netcdf-java/current/userguide/>`_
-      - edu.ucar:cdm-core:5.6.0
+    * - `NetCDF-Java Library v5.11.0 <https://docs.unidata.ucar.edu/netcdf-java/current/userguide/>`_
+      - edu.ucar:cdm-core:5.11.0
       - `BSD 3-Clause`_
     * - `Joda time v2.12.7 <https://github.com/JodaOrg/joda-time>`_
       - joda-time:joda-time:2.12.7
@@ -104,8 +104,8 @@ The complete list of third-party dependencies for `formats-gpl.jar` is as follow
     * - `BeanShell v2.0b4 <http://www.beanshell.org>`_
       - org.beanshell:bsh:2.0b4
       - `Sun Public License / LGPL`_
-    * - `Hamcrest Core v1.1 <https://github.com/hamcrest/JavaHamcrest>`_
-      - org.hamcrest:hamcrest-core:1.1
+    * - `Hamcrest Core v1.2.1 <https://github.com/hamcrest/JavaHamcrest>`_
+      - org.hamcrest:hamcrest-core:1.2.1
       - `BSD 3-Clause`_
     * - `Objenesis v3.3 <http://objenesis.org>`_
       - org.objenesis:objenesis:3.3
@@ -116,8 +116,8 @@ The complete list of third-party dependencies for `formats-gpl.jar` is as follow
     * - `Native Library Loader v2.4.0 <https://github.com/scijava/native-lib-loader>`_
       - org.scijava:native-lib-loader:2.4.0
       - `BSD License`_
-    * - `SLF4J API v2.0.9 <http://www.slf4j.org>`_
-      - org.slf4j:slf4j-api:2.0.9
+    * - `SLF4J API v2.0.18 <http://www.slf4j.org>`_
+      - org.slf4j:slf4j-api:2.0.18
       - `MIT License`_
     * - `TestNG v6.8 <https://testng.org/>`_
       - org.testng:testng:6.8
@@ -137,48 +137,54 @@ The complete list of third-party dependencies for `formats-gpl.jar` is as follow
     * - `XML Commons External Components XML APIs v1.4.01 <http://xerces.apache.org/xml-commons/components/external/>`_
       - xml-apis:xml-apis:1.4.01
       - `Apache License v2.0`_
-    * - `json v20231013 <https://github.com/stleary/json-java>`_
-      - org.json:json:20231013
+    * - `json v20260719 <https://github.com/stleary/json-java>`_
+      - org.json:json:20260719
       - `Public Domain <https://github.com/stleary/JSON-java/blob/master/LICENSE>`__
     * - `sqlite v3.49.1.0 <https://github.com/xerial/sqlite-jdbc>`_
       - org.xerial:sqlite-jdbc:3.49.1.0
       - `Apache License v2.0`_
-    * - `failureaccess v1.0.1 <https://github.com/google/guava>`_
-      - com.google.guava:failureaccess:1.0.1
+    * - `failureaccess v1.0.3 <https://github.com/google/guava>`_
+      - com.google.guava:failureaccess:1.0.3
       - `Apache License v2.0`_
     * - `listenablefuture v9999.0 <https://github.com/google/guava>`_
       - com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava
       - `Apache License v2.0`_
+    * - `jspecify <https://jspecify.dev/>`_
+      - org.jspecify:jspecify:1.0.1
+      - `Apache License v2.0`_
     * - `jsr305 v3.0.2 <https://github.com/findbugsproject/findbugs>`_
       - com.google.code.findbugs:jsr305:3.0.2
       - `BSD 3-Clause`_
-    * - `checker-qual v3.33.0 <https://checkerframework.org/>`_
-      - org.checkerframework:checker-qual:3.33.0
-      - `GPL v2`_
-    * - `errorprone v2.18.0 <https://errorprone.info/>`_
-      - com.google.errorprone:error_prone_annotations:2.18.0
+    * - `errorprone v2.50.0 <https://errorprone.info/>`_
+      - com.google.errorprone:error_prone_annotations:2.50.0
       - `Apache License v2.0`_
-    * - `j2objc-annotations v2.8 <https://developers.google.com/j2objc/>`_
-      - com.google.j2objc:j2objc-annotations:2.8
+    * - `j2objc-annotations v3.1 <https://developers.google.com/j2objc/>`_
+      - com.google.j2objc:j2objc-annotations:3.1
       - `Apache License v2.0`_
-    * - `httpservices v5.6.0 <https://docs.unidata.ucar.edu/netcdf-java/current/userguide/>`_
-      - edu.ucar:httpservices:5.6.0
+    * - `httpservices v5.11.0 <https://docs.unidata.ucar.edu/netcdf-java/current/userguide/>`_
+      - edu.ucar:httpservices:5.11.0
       - `BSD 3-Clause`_
-    * - `httpclient v4.5.13 <https://hc.apache.org/>`_
-      - org.apache.httpcomponents:httpclient:4.5.13
+    * - `httpclient v4.5.14 <https://hc.apache.org/>`_
+      - org.apache.httpcomponents:httpclient:4.5.14
       - `Apache License v2.0`_
     * - `commons-codec v1.11 <https://commons.apache.org/proper/commons-codec/>`_
       - commons-codec:commons-codec:1.11
       - `Apache License v2.0`_
-    * - `commons-math v1.2 <https://commons.apache.org/proper/commons-math/>`_
-      - commons-math:commons-math:1.2
+    * - `commons-math v3.6.1 <https://commons.apache.org/proper/commons-math/>`_
+      - org.apache.commons:commons-math3
       - `Apache License v2.0`_
-    * - `httpmime v4.5.13 <https://hc.apache.org/>`_
-      - org.apache.httpcomponents:httpmime:4.5.13
+    * - `httpmime v4.5.14 <https://hc.apache.org/>`_
+      - org.apache.httpcomponents:httpmime:4.5.14
       - `Apache License v2.0`_
-    * - `re2j v1.3 <https://github.com/google/re2j>`_
-      - com.google.re2j:re2j:1.3
+    * - `re2j v1.8 <https://github.com/google/re2j>`_
+      - com.google.re2j:re2j:1.8
       - `Go License`_
+    * - `libjpeg-turbo 0.1.0 <https://github.com/glencoesoftware/libjpeg-turbo-java>`_
+      - com.glencoesoftware:libjpeg-turbo:0.1.0
+      - `BSD 3-Clause`_
+    * - `jxrlib 0.2.4 <https://github.com/glencoesoftware/jxrlib>`_
+      - ome:jxrlib-all:0.2.4
+      - `BSD License`_
 
 The below are optional dependencies :
 
@@ -188,11 +194,11 @@ The below are optional dependencies :
     * - Package
       - Maven name
       - License
-    * - `Logback Classic v1.3.16 <https://logback.qos.ch>`_
-      - ch.qos.logback:logback-classic:1.3.16
+    * - `Logback Classic v1.5.37 <https://logback.qos.ch>`_
+      - ch.qos.logback:logback-classic:1.5.37
       - `Eclipse Public License v1.0`_
-    * - `Logback Core v1.3.16 <https://logback.qos.ch>`_
-      - ch.qos.logback:logback-core:1.3.16
+    * - `Logback Core v1.5.37 <https://logback.qos.ch>`_
+      - ch.qos.logback:logback-core:1.5.37
       - `Eclipse Public License v1.0`_
 
 As described in :ref:`versioning-policy`, the minor version number of a
