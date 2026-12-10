@@ -21,6 +21,7 @@ File format fixes:
     - fix reading of files with no pyramid data
     - fix default pixel value to match what is displayed in OlyVIA
     - correctly scale physical pixel sizes for each pyramid resolution
+    - implement support for precompressed tiles
     - represent calibration function as four separate keys in original metadata table (thanks to Brenden Ferland):
         + `Calibration Function Slope`
         + `Calibration Function Origin`
@@ -28,6 +29,8 @@ File format fixes:
         + `Calibration Function NPoints`
 * CV7000/CV8000
     - improve channel name parsing
+* Hamamatsu NDPI
+    - improve support for precompressed tiles
 * Imaris HDF
     - support datasets containing soft links
 * Imspector OBF
@@ -41,6 +44,7 @@ File format fixes:
 * OME-TIFF
     - reduce memory required to read pyramid data, particularly plates with pyramids
     - make reader easier to extend for other OME-TIFF-based formats
+    - implement support for precompressed tiles
 * Operetta/Harmony
     - fix handling of file paths containing backslashes
 * Pyramid TIFF
@@ -71,7 +75,10 @@ Bio-Formats improvements:
 * Remove unsupported `Dockerfile`
 * Support re-opening readers when only file handles were closed via `IFormatReader.close(false)` (thanks to Talley Lambert)
 * Update `IExtraMetadataWriter.setExtraMetadata(...)` to accept an `Object`
-* `FakeReader` correctly scales physical pixel sizes for each pyramid resolution
+* `FakeReader`
+    - correctly scale physical pixel sizes for each pyramid resolution
+    - implement support for precompressed tiles
+* Add API to report bounding boxes for precompressed tiles
 * Add API to allow reporting of axis orientations
     - Designed to report anatomical orientation metadata as described in https://ngff.openmicroscopy.org/rfc/4
     - Implemented for medical imaging formats:
