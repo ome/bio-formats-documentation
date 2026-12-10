@@ -14,56 +14,76 @@ File format fixes:
 
 * BDV
     - correctly scale physical pixel sizes for each pyramid resolution
+
 * DICOM
     - fix several code quality warnings
     - make it easier to retrieve a `loci.formats.dicom.DicomTile` object representing a specific tile
+
 * Evident/Olympus VSI
     - fix reading of files with no pyramid data
     - fix default pixel value to match what is displayed in OlyVIA
     - correctly scale physical pixel sizes for each pyramid resolution
     - implement support for precompressed tiles
     - represent calibration function as four separate keys in original metadata table (thanks to Brenden Ferland):
+
         + `Calibration Function Slope`
         + `Calibration Function Origin`
         + `Calibration Function Final`
         + `Calibration Function NPoints`
+
 * CV7000/CV8000
     - improve channel name parsing
+
 * Hamamatsu NDPI
     - improve support for precompressed tiles
+
 * Imaris HDF
     - support datasets containing soft links
+
 * Imspector OBF
     - represent data with complex pixel type as two float/double channels (thanks to Nils Gladitz)
+
 * Leica LEI
     - improve checks for invalid TIFF files
+
 * Leica SCN
     - fix "pink" images for data with scanner model `Aperio Leica Biosystems FL`
+
 * Metamorph STK
     - improve checks for invalid TIFF files
+
 * OME-TIFF
     - reduce memory required to read pyramid data, particularly plates with pyramids
     - make reader easier to extend for other OME-TIFF-based formats
     - implement support for precompressed tiles
+
 * Operetta/Harmony
     - fix handling of file paths containing backslashes
+
 * Pyramid TIFF
     - correctly scale physical pixel sizes for each pyramid resolution
+
 * SlideBook 7 (thanks to Intelligent Imaging Innovations)
     - support base64 encoding
     - translate annotations into OME-XML
     - fix montage reading issues
     - improve future maintainability
+
 * Aperio SVS
     - correctly scale physical pixel sizes for each pyramid resolution
+
 * TIFF
     - fix tile unpacking errors in several uncommon use cases
+
 * TissueGnostics TFCYTO
     - correctly scale physical pixel sizes for each pyramid resolution
+
 * Ventana BIF
     - correctly scale physical pixel sizes for each pyramid resolution
+
 * Zeiss CZI
     - correctly scale physical pixel sizes for each pyramid resolution
+
 * Zeiss LSM
     - improve checks for invalid TIFF files
 
@@ -72,16 +92,19 @@ Bio-Formats improvements:
 * Automatically build Javadocs
 * Remove `ZarrReader` from `readers.txt`
     - See https://github.com/ome/ZarrReader/blob/main/README.md
+
 * Remove unsupported `Dockerfile`
 * Support re-opening readers when only file handles were closed via `IFormatReader.close(false)` (thanks to Talley Lambert)
 * Update `IExtraMetadataWriter.setExtraMetadata(...)` to accept an `Object`
 * `FakeReader`
     - correctly scale physical pixel sizes for each pyramid resolution
     - implement support for precompressed tiles
+
 * Add API to report bounding boxes for precompressed tiles
 * Add API to allow reporting of axis orientations
     - Designed to report anatomical orientation metadata as described in https://ngff.openmicroscopy.org/rfc/4
     - Implemented for medical imaging formats:
+
         + DICOM
         + Analyze
         + Bruker
@@ -89,6 +112,7 @@ Bio-Formats improvements:
         + MINC
         + Nifti
         + Varian FDF
+
 * Deprecate upgrade check features that refer to `ci.openmicroscopy.org`
 * Fix behavior of `-no-upgrade` option in `xmlvalid`
 * ImageJ plugins
@@ -105,6 +129,7 @@ Component updates:
 * Remove `turbojpeg` component in favor of `com.glencoesoftware:libjpeg-turbo:0.1.0`
     - The `turbojpeg` component in https://github.com/ome/bioformats has been fully removed, see https://github.com/glencoesoftware/libjpeg-turbo-java/releases/tag/v0.1.0
     - Note this adds OSX arm64 and Linux aarch64 support
+
 * OME components with `groupId` changed from `ome` to `org.openmicroscopy`:
     - `ome-stubs` was upgraded to `6.1.3`
     - `metakit` was upgraded to `5.5.0`
