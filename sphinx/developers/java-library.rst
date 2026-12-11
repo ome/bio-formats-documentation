@@ -21,7 +21,10 @@ its Java dependencies including Bio-Formats.
   In order to retrieve the NetCDF dependency of Bio-Formats, it is necessary
   to configure the Unidata releases repository in addition to Maven Central
   in your :examples:`pom.xml`, :examples:`build.gradle` or
-  :file:`ivy.xml` file.
+  :file:`ivy.xml` file. Similarly, to retrieve the jxrlib dependency it is
+  currently necessary to configure the OME Artifactory releases repository,
+  as indicated in the examples above.
+
 
 Bio-Formats as a Java library
 -----------------------------
