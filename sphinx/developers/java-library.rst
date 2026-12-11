@@ -104,8 +104,8 @@ The complete list of third-party dependencies for `formats-gpl.jar` is as follow
     * - `BeanShell v2.0b4 <http://www.beanshell.org>`_
       - org.beanshell:bsh:2.0b4
       - `Sun Public License / LGPL`_
-    * - `Hamcrest Core v1.2.1 <https://github.com/hamcrest/JavaHamcrest>`_
-      - org.hamcrest:hamcrest-core:1.2.1
+    * - `Hamcrest Core v1.1 <https://github.com/hamcrest/JavaHamcrest>`_
+      - org.hamcrest:hamcrest-core:1.1
       - `BSD 3-Clause`_
     * - `Objenesis v3.3 <http://objenesis.org>`_
       - org.objenesis:objenesis:3.3
