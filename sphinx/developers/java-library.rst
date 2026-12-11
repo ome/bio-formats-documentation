@@ -4,11 +4,8 @@ Using Bio-Formats as a Java library
 Bio-Formats as a Maven, Gradle or Ivy dependency
 ------------------------------------------------
 
-All released :file:`.jar` artifacts are published to and can be obtained from
-the `OME Artifactory <https://artifacts.openmicroscopy.org/artifactory>`_.  The
-"Client Settings" section of the Artifactory main page provides example code
-snippets for inclusion into your Gradle, Maven or Ivy project, which will
-enable the use of this repository.
+As of Bio-Formats 9.0.0, all released :file:`.jar` artifacts are published to
+and can be obtained from Maven Central.
 
 .. versionchanged:: 6.12.0
 
@@ -22,9 +19,12 @@ its Java dependencies including Bio-Formats.
 
 .. note::
   In order to retrieve the NetCDF dependency of Bio-Formats, it is necessary
-  to configure the Unidata releases repository in addition to Maven Central and
-  the OME artifactory in your :examples:`pom.xml`, :examples:`build.gradle` or
-  :file:`ivy.xml` file.
+  to configure the Unidata releases repository in addition to Maven Central
+  in your :examples:`pom.xml`, :examples:`build.gradle` or
+  :file:`ivy.xml` file. Similarly, to retrieve the jxrlib dependency it is
+  currently necessary to configure the OME Artifactory releases repository,
+  as indicated in the examples above.
+
 
 Bio-Formats as a Java library
 -----------------------------
