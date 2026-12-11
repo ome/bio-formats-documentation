@@ -130,21 +130,18 @@ Component updates:
 * `com.google.guava:guava` was upgraded to `33.7.2-jre`
 * `org.slf4j:slf4j-api` was upgraded to `2.0.18`
 * `ch.qos.logback:logback-core` and `ch.qos.logback:logback-classic` were upgraded to `1.5.37`
+* `ome-stubs` was upgraded to `6.1.3`
+* `ome-metakit` was upgraded to `5.5.0`
+* `ome-common` was upgraded to `7.0.0`
+* `ome-model` was upgraded to `6.7.0`
+* `ome-poi` was upgraded to `5.5.0`
+* `ome-mdbtools` was upgraded to `5.4.1`
+* `ome-jai` was upgraded to `0.2.1`
+* `ome-codecs` was upgraded to `1.3.0`
 * Remove `turbojpeg` component in favor of `com.glencoesoftware:libjpeg-turbo:0.1.0`
 
     - The `turbojpeg` component in https://github.com/ome/bioformats has been fully removed, see https://github.com/glencoesoftware/libjpeg-turbo-java/releases/tag/v0.1.0
     - Note this adds OSX arm64 and Linux aarch64 support
-
-* OME components with `groupId` changed from `ome` to `org.openmicroscopy`:
-
-    - `ome-stubs` was upgraded to `6.1.3`
-    - `metakit` was upgraded to `5.5.0`
-    - `ome-common` was upgraded to `7.0.0`
-    - `ome-model` was upgraded to `6.7.0`
-    - `ome-poi` was upgraded to `5.5.0`
-    - `ome-mdbtools` was upgraded to `5.4.1`
-    - `ome-jai` was upgraded to `0.2.1`
-    - `ome-codecs` was upgraded to `1.3.0`
 
 8.5.0 (2026 March)
 ------------------
