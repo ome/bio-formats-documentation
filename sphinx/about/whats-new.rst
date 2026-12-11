@@ -89,6 +89,7 @@ File format fixes:
 
 Bio-Formats improvements:
 
+* Update contributing instructions to reflect current OME policies
 * Automatically build Javadocs
 * Remove `ZarrReader` from `readers.txt`
 
