@@ -1,6 +1,149 @@
 Version history
 ===============
 
+9.0.0 (2026 December)
+---------------------
+
+Important upgrade notices:
+
+* **Java 11** is now the minimum supported version
+* `groupId` in Maven POMs changed from `ome` to `org.openmicroscopy`
+* Artifacts now deployed to Maven Central instead of `artifacts.openmicroscopy.org`
+
+File format fixes:
+
+* BDV
+    - correctly scale physical pixel sizes for each pyramid resolution
+
+* DICOM
+    - fix several code quality warnings
+    - make it easier to retrieve a `loci.formats.dicom.DicomTile` object representing a specific tile
+
+* Evident/Olympus VSI
+    - fix reading of files with no pyramid data
+    - fix default pixel value to match what is displayed in OlyVIA
+    - correctly scale physical pixel sizes for each pyramid resolution
+    - implement support for precompressed tiles
+    - represent calibration function as four separate keys in original metadata table (thanks to Brenden Ferland):
+
+        + `Calibration Function Slope`
+        + `Calibration Function Origin`
+        + `Calibration Function Final`
+        + `Calibration Function NPoints`
+
+* CV7000/CV8000
+    - improve channel name parsing
+
+* Hamamatsu NDPI
+    - improve support for precompressed tiles
+
+* Imaris HDF
+    - support datasets containing soft links
+
+* Imspector OBF
+    - represent data with complex pixel type as two float/double channels (thanks to Nils Gladitz)
+
+* Leica LEI
+    - improve checks for invalid TIFF files
+
+* Leica SCN
+    - fix "pink" images for data with scanner model `Aperio Leica Biosystems FL`
+
+* Metamorph STK
+    - improve checks for invalid TIFF files
+
+* OME-TIFF
+    - reduce memory required to read pyramid data, particularly plates with pyramids
+    - make reader easier to extend for other OME-TIFF-based formats
+    - implement support for precompressed tiles
+
+* Operetta/Harmony
+    - fix handling of file paths containing backslashes
+
+* Pyramid TIFF
+    - correctly scale physical pixel sizes for each pyramid resolution
+
+* SlideBook 7 (thanks to Intelligent Imaging Innovations)
+    - support base64 encoding
+    - translate annotations into OME-XML
+    - fix montage reading issues
+    - improve future maintainability
+
+* Aperio SVS
+    - correctly scale physical pixel sizes for each pyramid resolution
+
+* TIFF
+    - fix tile unpacking errors in several uncommon use cases
+
+* TissueGnostics TFCYTO
+    - correctly scale physical pixel sizes for each pyramid resolution
+
+* Ventana BIF
+    - correctly scale physical pixel sizes for each pyramid resolution
+
+* Zeiss CZI
+    - correctly scale physical pixel sizes for each pyramid resolution
+
+* Zeiss LSM
+    - improve checks for invalid TIFF files
+
+Bio-Formats improvements:
+
+* Update contributing instructions to reflect current OME policies
+* Automatically build Javadocs
+* Remove `ZarrReader` from `readers.txt`
+
+    - See https://github.com/ome/ZarrReader/blob/main/README.md
+
+* Remove unsupported `Dockerfile`
+* Support re-opening readers when only file handles were closed via `IFormatReader.close(false)` (thanks to Talley Lambert)
+* Update `IExtraMetadataWriter.setExtraMetadata(...)` to accept an `Object`
+* `FakeReader`
+
+    - correctly scale physical pixel sizes for each pyramid resolution
+    - implement support for precompressed tiles
+
+* Add API to report bounding boxes for precompressed tiles
+* Add API to allow reporting of axis orientations
+
+    - Designed to report anatomical orientation metadata as described in https://ngff.openmicroscopy.org/rfc/4
+    - Implemented for medical imaging formats:
+
+        + DICOM
+        + Analyze
+        + Bruker
+        + Inveon
+        + MINC
+        + Nifti
+        + Varian FDF
+
+* Deprecate upgrade check features that refer to `ci.openmicroscopy.org`
+* Fix behavior of `-no-upgrade` option in `xmlvalid`
+* ImageJ plugins
+
+    - Allow slices to be deleted from virtual stacks
+    - Do not fail to export if metadata describes an invalid number of bits per pixel
+
+Component updates:
+
+* `org.json:json` was upgraded to `20260719`
+* `edu.ucar:cdm-core` was upgraded to `5.11.0`
+* `com.google.guava:guava` was upgraded to `33.7.2-jre`
+* `org.slf4j:slf4j-api` was upgraded to `2.0.18`
+* `ch.qos.logback:logback-core` and `ch.qos.logback:logback-classic` were upgraded to `1.5.37`
+* `ome-stubs` was upgraded to `6.1.3`
+* `ome-metakit` was upgraded to `5.5.0`
+* `ome-common` was upgraded to `7.0.0`
+* `ome-model` was upgraded to `6.7.0`
+* `ome-poi` was upgraded to `5.5.0`
+* `ome-mdbtools` was upgraded to `5.4.1`
+* `ome-jai` was upgraded to `0.2.1`
+* `ome-codecs` was upgraded to `1.3.0`
+* Remove `turbojpeg` component in favor of `com.glencoesoftware:libjpeg-turbo:0.1.0`
+
+    - The `turbojpeg` component in https://github.com/ome/bioformats has been fully removed, see https://github.com/glencoesoftware/libjpeg-turbo-java/releases/tag/v0.1.0
+    - Note this adds OSX arm64 and Linux aarch64 support
+
 8.5.0 (2026 March)
 ------------------
 

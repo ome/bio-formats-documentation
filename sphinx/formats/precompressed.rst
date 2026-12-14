@@ -23,6 +23,9 @@ Formats that support precompressed tile reading
 * SVS (since 7.1.0)
 * NDPI (since 8.0.0)
 * DICOM (since 8.0.0)
+* Evident/Olympus VSI (since 9.0.0)
+* OME-TIFF (since 9.0.0)
+* :doc:`artificial data </developers/generating-test-images>` (since 9.0.0)
 
 .. _precompressed#writers:
 
