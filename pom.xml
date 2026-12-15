@@ -29,7 +29,7 @@
     <formats-gpl.version>${bioformats.version}</formats-gpl.version>
     <formats-bsd.version>${bioformats.version}</formats-bsd.version>
     <formats-api.version>${bioformats.version}</formats-api.version>
-    <bio-formats-examples.version>9.0.0</bio-formats-examples.version>
+    <bio-formats-examples.version>9.0.1</bio-formats-examples.version>
     <logback.version>1.5.37</logback.version>
 
     <sphinx.bioformats.source.branch>develop</sphinx.bioformats.source.branch>
@@ -203,7 +203,7 @@
                   <outputDirectory>${omexml.classes}</outputDirectory>
                 </artifactItem>
                 <artifactItem>
-                  <groupId>ome</groupId>
+                  <groupId>org.openmicroscopy</groupId>
                   <artifactId>formats-api</artifactId>
                   <version>${bioformats.version}</version>
                   <type>jar</type>
@@ -212,7 +212,7 @@
                   <outputDirectory>${unpacked.source}/formats-api</outputDirectory>
                 </artifactItem>
                 <artifactItem>
-                  <groupId>ome</groupId>
+                  <groupId>org.openmicroscopy</groupId>
                   <artifactId>formats-bsd</artifactId>
                   <version>${bioformats.version}</version>
                   <type>jar</type>
@@ -221,7 +221,7 @@
                   <outputDirectory>${unpacked.source}/formats-bsd</outputDirectory>
                 </artifactItem>
                 <artifactItem>
-                  <groupId>ome</groupId>
+                  <groupId>org.openmicroscopy</groupId>
                   <artifactId>formats-gpl</artifactId>
                   <version>${bioformats.version}</version>
                   <type>jar</type>
@@ -230,7 +230,7 @@
                   <outputDirectory>${unpacked.source}/formats-gpl</outputDirectory>
                 </artifactItem>
                 <artifactItem>
-                  <groupId>ome</groupId>
+                  <groupId>org.openmicroscopy</groupId>
                   <artifactId>bio-formats-examples</artifactId>
                   <version>${bio-formats-examples.version}</version>
                   <type>jar</type>
