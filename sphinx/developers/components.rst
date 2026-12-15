@@ -32,7 +32,6 @@ Forks of existing projects
 --------------------------
 
 - :ref:`jai <forks-jai>`
-- :ref:`turbojpeg <forks-turbojpeg>`
 
 All components
 --------------
@@ -86,19 +85,6 @@ The status of this component means that you may encounter errors due to
 conflicting JARs e.g. between Bio-Formats and other toolboxes within Fiji or
 MATLAB, especially when trying to open JPEG-2000 data. In this case, you will
 need to remove the conflicting JAR(s) as a workaround.
-
-.. _forks-turbojpeg:
-
-:sourcedir:`forks/turbojpeg (libjpeg-turbo Java bindings) <components/forks/turbojpeg>`:
-
-`Ant: jar-turbojpeg`
-
-This is a fork of `libjpeg-turbo <https://libjpeg-turbo.org>`_.
-There are not any real code changes, but having this as a separate component
-allows us to package the libjpeg-turbo Java API together with all of the
-required binaries into a single .jar file using `native-lib-loader
-<https://github.com/scijava/native-lib-loader>`_.  There are no dependencies
-on other components.
 
 .. _formats-api:
 
@@ -161,6 +147,7 @@ now available as separate build dependencies:
 - :ref:`OME MDB Tools (Java) <forks-mdbtools>`
 - :ref:`OME Apache Jakarta POI <forks-poi>`
 - :ref:`JXRlib <jxrlib>`
+- :ref:`libjpeg-turbo <libjpeg-turbo>`
 
 Decoupled OME data model components:
 
@@ -272,3 +259,10 @@ expected to replace the stub .jar files at runtime.
 
 This component contains the Java bindings for jxrlib, an open source
 implementation of the JPEG-XR image format standard.
+
+.. _libjpeg-turbo:
+
+`libjpeg-turbo <https://github.com/glencoesoftware/libjpeg-turbo-java>`__:
+
+This component contains the Java bindings and compiled builds of the libjpeg-turbo
+library for different operating systems and architectures.
