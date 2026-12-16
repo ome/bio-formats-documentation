@@ -19,11 +19,11 @@ contains additional logic to automatically detect the format of a file and
 delegate subsequent calls to the appropriate reader.
 
 Prior to retrieving pixels or metadata, it is necessary to call
-:javadoc:`setId(java.lang.String) <loci/formats/IFormatHandler.html#setId-java.lang.String->`
+:javadoc:`setId(java.lang.String) <loci/formats/IFormatHandler.html#setId(java.lang.String)>`
 on the reader instance, passing in the name of the file to read. Some formats
 allow multiple series (5D image stacks) per file; in this case you may wish to
 call
-:javadoc:`setSeries(int)  <loci/formats/IFormatReader.html#setSeries-int->` to
+:javadoc:`setSeries(int)  <loci/formats/IFormatReader.html#setSeries(int)>` to
 change which series is being read.
 
 Raw pixels are always retrieved one plane at a time. Planes are returned
@@ -93,7 +93,7 @@ Format-specific metadata refers to any other data specified in the file - this
 includes acquisition and hardware parameters, among other things. This data
 is stored internally in a **java.util.Hashtable**, and can be accessed in one
 of two ways: individual values can be retrieved by calling
-:javadoc:`getMetadataValue(java.lang.String) <loci/formats/IFormatReader.html#getMetadataValue-java.lang.String->`,
+:javadoc:`getMetadataValue(java.lang.String) <loci/formats/IFormatReader.html#getMetadataValue(java.lang.String)>`,
 which gets the value of the specified key.
 Note that the keys in this Hashtable are different for each format, hence the
 name "format-specific metadata".
