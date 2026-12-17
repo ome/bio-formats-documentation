@@ -40,43 +40,43 @@ table below together with the appropriate accessor method:
     - API method
 
   * - image width
-    - :javadoc:`getSizeX() <loci/formats/IFormatReader.html#getSizeX-->`
+    - :javadoc:`getSizeX() <loci/formats/IFormatReader.html#getSizeX()>`
 
   * - image height
-    - :javadoc:`getSizeY() <loci/formats/IFormatReader.html#getSizeY-->`
+    - :javadoc:`getSizeY() <loci/formats/IFormatReader.html#getSizeY()>`
 
   * - number of series per file
-    - :javadoc:`getSeriesCount() <loci/formats/IFormatReader.html#getSeriesCount-->`
+    - :javadoc:`getSeriesCount() <loci/formats/IFormatReader.html#getSeriesCount()>`
 
   * - total number of images per series
-    - :javadoc:`getImageCount() <loci/formats/IFormatReader.html#getImageCount-->`
+    - :javadoc:`getImageCount() <loci/formats/IFormatReader.html#getImageCount()>`
 
   * - number of slices in the current series
-    - :javadoc:`getSizeZ() <loci/formats/IFormatReader.html#getSizeZ-->`
+    - :javadoc:`getSizeZ() <loci/formats/IFormatReader.html#getSizeZ()>`
 
   * - number of timepoints in the current series
-    - :javadoc:`getSizeT() <loci/formats/IFormatReader.html#getSizeT-->`
+    - :javadoc:`getSizeT() <loci/formats/IFormatReader.html#getSizeT()>`
 
   * - number of actual channels in the current series
-    - :javadoc:`getSizeC() <loci/formats/IFormatReader.html#getSizeC-->`
+    - :javadoc:`getSizeC() <loci/formats/IFormatReader.html#getSizeC()>`
 
   * - number of channels per image
-    - :javadoc:`getRGBChannelCount() <loci/formats/IFormatReader.html#getRGBChannelCount-->`
+    - :javadoc:`getRGBChannelCount() <loci/formats/IFormatReader.html#getRGBChannelCount()>`
 
   * - the ordering of the images within the current series
-    - :javadoc:`getDimensionOrder() <loci/formats/IFormatReader.html#getDimensionOrder-->`
+    - :javadoc:`getDimensionOrder() <loci/formats/IFormatReader.html#getDimensionOrder()>`
 
   * - whether each image is RGB
-    - :javadoc:`isRGB() <loci/formats/IFormatReader.html#isRGB-->`
+    - :javadoc:`isRGB() <loci/formats/IFormatReader.html#isRGB()>`
 
   * - whether the pixel bytes are in little-endian order
-    - :javadoc:`isLittleEndian() <loci/formats/IFormatReader.html#isLittleEndian-->`
+    - :javadoc:`isLittleEndian() <loci/formats/IFormatReader.html#isLittleEndian()>`
 
   * - whether the channels in an image are interleaved
-    - :javadoc:`isInterleaved() <loci/formats/IFormatReader.html#isInterleaved-->`
+    - :javadoc:`isInterleaved() <loci/formats/IFormatReader.html#isInterleaved()>`
 
   * - the type of pixel data in this file
-    - :javadoc:`getPixelType() <loci/formats/IFormatReader.html#getPixelType-->`
+    - :javadoc:`getPixelType() <loci/formats/IFormatReader.html#getPixelType()>`
 
 All file formats are guaranteed to accurately report core metadata.
 

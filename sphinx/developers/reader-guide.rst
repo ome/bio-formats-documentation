@@ -55,9 +55,9 @@ Methods to override
   :javadoc:`FormatException <loci/formats/FormatException.html>` if the image
   number is invalid (less than 0 or >= the number of images).  The ordering of
   the array returned by openBytes should correspond to the values returned by
-  :javadoc:`isLittleEndian <loci/formats/IFormatReader.html#isLittleEndian-->`
+  :javadoc:`isLittleEndian <loci/formats/IFormatReader.html#isLittleEndian()>`
   and
-  :javadoc:`isInterleaved <loci/formats/IFormatReader.html#isInterleaved-->`.
+  :javadoc:`isInterleaved <loci/formats/IFormatReader.html#isInterleaved()>`.
   Also, the length of the byte array should be [image width * image height *
   bytes per pixel].  Extra bytes will generally be truncated. It is recommended
   that the first line of this method be
@@ -83,7 +83,7 @@ Methods to override
 
   The most common way to set up the OME-XML metadata for the reader is to
   initialize the MetadataStore using the
-  :javadoc:`makeFilterMetadata() <loci/formats/FormatReader.html#makeFilterMetadata-->` method and populate the
+  :javadoc:`makeFilterMetadata() <loci/formats/FormatReader.html#makeFilterMetadata()>` method and populate the
   Pixels elements of the metadata store from the ``core`` variable using the
   :javadoc:`MetadataTools.populatePixels(MetadataStore, FormatReader) <loci/formats/MetadataTools.html#populatePixels(loci.formats.meta.MetadataStore,loci.formats.IFormatReader)>` method::
 

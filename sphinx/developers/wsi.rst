@@ -26,7 +26,7 @@ After ``setFlattenedResolutions(false)``, each series represents an entire image
 just a single resolution.  Calling ``setSeries(...)`` then skips over
 all other resolutions in the same pyramid, to either the next pyramid (if
 multiple pyramids are stored), or the thumbnail or barcode image (if present).
-To access the smaller resolutions in the pyramid, use the :javadoc:`getResolutionCount() <loci/formats/IPyramidHandler.html#getResolutionCount-->`
+To access the smaller resolutions in the pyramid, use the :javadoc:`getResolutionCount() <loci/formats/IPyramidHandler.html#getResolutionCount()>`
 and :javadoc:`setResolution(int) <loci/formats/IPyramidHandler.html#setResolution(int)>` methods.
 
 Most formats only store one pyramid per fileset, but some (e.g. :doc:`/formats/cellsens-vsi`)
@@ -39,8 +39,8 @@ from that of the pyramid(s).
 For an example of how to use the pyramid resolution API, see :java_examples:`SubResolutionExample.java`.
 
 Bio-Formats also provides some visibility into how the tiles are stored via the
-:javadoc:`getOptimalTileWidth() <loci/formats/IFormatReader.html#getOptimalTileWidth-->` and
-:javadoc:`getOptimalTileHeight() <loci/formats/IFormatReader.html#getOptimalTileHeight-->` methods.
+:javadoc:`getOptimalTileWidth() <loci/formats/IFormatReader.html#getOptimalTileWidth()>` and
+:javadoc:`getOptimalTileHeight() <loci/formats/IFormatReader.html#getOptimalTileHeight()>` methods.
 This is a suggestion of the size of tiles to be passed to
 :javadoc:`openBytes(int, byte[], int, int, int, int) <loci/formats/IFormatReader.html#openBytes(int,byte[],int,int,int,int)>`,
 in order to minimize the number of tile decompressions.  In most cases, and especially for
